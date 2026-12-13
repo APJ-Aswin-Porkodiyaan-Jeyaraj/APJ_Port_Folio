@@ -1,0 +1,13 @@
+# APJ Golden Signal — final portfolio
+
+## Preview
+Open `index.html` in a browser after extracting the ZIP. Alternatively, run `python -m http.server 8000` in this folder and open http://localhost:8000. The standalone preview contains embedded assets; it is for review only.
+
+## Edit your content
+Open `content.js` in GitHub and click Edit. Change text inside quotes; preserve commas and brackets. The `home.intro` field is the homepage summary, `about.paragraphs` is the detailed bio, `projects.items` contains the individual project tiles and case studies, and `skills.groups` contains categorized skills. To add a project, copy an existing project object, change its title, category (`data`, `ai`, `knowledge`, or `software`, or space-separated combinations), description, tools and case study. Upload a matching WebP image to `assets/` and update its `image` path. The gallery updates automatically and lists all projects together. Update `about.metrics` and the projects subtitle if your project total changes. The static fallback in `index.html` reflects this release; update that fallback separately if you need no-JavaScript visitors to see future edits. The email is set in `links.enquiryEmail`; the email button opens a compose window in the visitor's configured email app or webmail handler, not a server submission. The address is public in the source. The portfolio does not include your phone number.
+
+## Publish on GitHub Pages
+Create a public repository named `<username>.github.io`. Upload the **contents** of this ZIP to its root (not a parent folder), commit to `main`, and in Settings → Pages choose Deploy from a branch, `main`, `/ (root)`, Save. After successful deployment, visit `https://<username>.github.io/`. Future commits to `content.js` update the deployed site. No build step, API keys or paid hosting.
+
+## Navigation and artwork
+Scroll or use the chapter controls; the project gallery has protected native scrolling and does not advance automatically. Use Next chapter, Continue to skills at the bottom, or the navigation bar to leave it. Use the APJ wordmark to return to Home. Cinematic mode is always active; no reading-mode or particle controls are displayed. Pointer/touch particles, golden waves and warp animations run automatically, except when the visitor has enabled their device’s reduced-motion preference. On phones, swipe at a chapter edge or use the navigation or Previous/Next controls. Projects scroll independently. All project images are AI concept artwork, not screenshots or evidence of results. Six tiles use distinct crops of two approved shared illustrations. No fabricated performance metrics or repository links are included.
